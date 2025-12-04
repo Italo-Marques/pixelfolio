@@ -1,0 +1,3 @@
+O PixelFolio é um portfólio pessoal e moderno desenvolvido por mim Italo Marques, mas com uma estética deliberadamente retrô, inspirada em sistemas operacionais clássicos (como o Windows 95) e jogos de vídeo game 8-bit.
+
+O objetivo principal deste projeto é demonstrar proficiência em tecnologias Front-End essenciais (HTML, CSS/Tailwind CSS, JavaScript) enquanto oferece uma experiência de usuário única e memorável. É a fusão perfeita entre a funcionalidade de um portfólio profissional e o charme nostálgico do design pixelizado
